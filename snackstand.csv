@@ -1,0 +1,16 @@
+Snack,Category,Price ($),Cost to Stock ($),Profit per Item ($),Units Sold,Total Profit ($),Times Sold Out,Shelf Spot
+Potato Chips,Salty,1.50,1.10,0.40,210,84.00,1,Eye-level
+Pretzels,Salty,1.50,1.15,0.35,95,33.25,0,Bottom
+Popcorn,Salty,2.00,1.40,0.60,120,72.00,0,Eye-level
+Candy Bar,Sweet,1.50,1.00,0.50,160,80.00,2,Eye-level
+Gummy Worms,Sweet,1.25,0.85,0.40,140,56.00,1,Eye-level
+Cookies,Sweet,2.50,1.20,1.30,60,78.00,0,Bottom
+Chocolate Bar,Sweet,2.50,1.30,1.20,55,66.00,0,Top
+Soda,Drink,2.00,1.40,0.60,180,108.00,3,Eye-level
+Water,Drink,1.50,0.80,0.70,130,91.00,0,Bottom
+Energy Drink,Drink,3.50,1.70,1.80,75,135.00,4,Eye-level
+Iced Coffee,Drink,3.00,1.60,1.40,70,98.00,2,Top
+Protein Bar,Healthy,3.00,1.40,1.60,70,112.00,3,Top
+Granola Bar,Healthy,2.00,1.30,0.70,85,59.50,0,Bottom
+Trail Mix,Healthy,2.50,1.55,0.95,50,47.50,0,Bottom
+Fruit Cup,Healthy,2.00,1.50,0.50,40,20.00,0,Bottom
