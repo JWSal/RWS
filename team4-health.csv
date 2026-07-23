@@ -1,0 +1,15 @@
+Food Category,Times Scanned,% Products Flagged,Allergen Alerts,Dictionary Lookups,Swaps Shown,Swaps Accepted
+Chips,1600,85,90,380,1360,520
+Soda,1500,90,20,240,1350,95
+Breakfast Cereal,1400,76,180,490,1060,480
+Candy,1300,88,70,300,1140,60
+Granola Bars,1250,78,320,520,975,430
+Bread,1200,68,380,300,816,470
+Flavored Yogurt,1100,70,210,350,770,400
+Fruit Juice,1050,74,40,260,777,250
+Protein Bars,980,80,300,580,784,360
+Frozen Dinners,860,84,240,640,722,300
+Pasta Sauce,760,72,90,320,547,300
+Deli Meat,720,82,130,460,590,250
+Canned Soup,700,80,150,410,560,240
+Salad Dressing,640,79,160,430,506,260
